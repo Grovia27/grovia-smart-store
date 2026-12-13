@@ -383,6 +383,24 @@ function saveProduct(id){
 renderCategories();
 renderProducts();
 updateCartCount();
+
+// GROVIA SUPABASE CONNECTION
+(async function () {
+  const SUPABASE_URL = "https://csatzsfgwitpotqrfqxf.supabase.co";
+
+  const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_bISzwwtA6QBfNtJVNlFKdA_u81tbo2w";
+
+  const { createClient } = await import(
+    "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm"
+  );
+
+  window.groviaSupabase = createClient(
+    SUPABASE_URL,
+    SUPABASE_PUBLISHABLE_KEY
+  );
+
+  console.log("GROVIA Supabase connected!");
+})();
 </script>
 </body>
 </html>
