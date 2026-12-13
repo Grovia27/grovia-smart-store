@@ -206,7 +206,7 @@ function saveProducts(){
 function saveCart(){
  localStorage.setItem("groviaCart",JSON.stringify(cart));
 }
-function imageUrl(category){
+function imageUrl(p.name){
  const id=categoryImages[category];
  return id ? `https://images.unsplash.com/${id}?auto=format&fit=crop&w=600&q=80` : "";
 }
